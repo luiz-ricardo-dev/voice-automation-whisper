@@ -1,4 +1,4 @@
-```markdown
+
 # 🎙️ Automação de Tarefas por Voz com Whisper e PyAutoGUI
 
 > Um projeto de automação desktop que utiliza Inteligência Artificial para transcrever comandos de voz e executar tarefas no sistema operacional.
@@ -80,6 +80,3 @@ Este projeto está sob a licença MIT.
 Desenvolvido por um programador Python em desenvolvimento 🐍
 </p>
 
-```
-
-```
